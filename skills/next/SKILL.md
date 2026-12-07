@@ -46,10 +46,8 @@ If nothing is left, say so and stop. Don't invent work.
 - Log each choice someone could later ask "why?" about with
   `log_decision`, on the cards it affects. Tick subtasks and checklist items
   as they get done.
-- Save screenshots, renders and other files in `outputs/`; alternatives to
-  pick from go in `outputs/variants/<group>/`. With the plugin's access key
-  set they attach to your card when you stop; without it, attach them with
-  `attach_file`.
+- Attach screenshots, renders and other files you make to the card with
+  `attach_file`; give alternatives to pick from the same group.
 - On long work, call `start_work` again before 30 minutes pass so the claim
   doesn't run out.
 

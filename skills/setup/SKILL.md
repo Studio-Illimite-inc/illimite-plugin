@@ -57,9 +57,8 @@ Work for this project is tracked on the illimité board "<board>" (<board id>).
   with a plan that says what you will do and how you will know it worked.
 - Follow the decisions, lessons and Context notes start_work returns.
 - Log each choice someone could later ask "why?" about with log_decision.
-- Save screenshots, renders and other files you make in outputs/
-  (alternatives to pick from in outputs/variants/<group>/): they are
-  attached to your card when you stop.
+- Attach screenshots, renders and other files you make to the card
+  (attach_file).
 - When done, finish_work with a note of what was done and check_first with
   what you are least sure of. If you stop early, finish_work with
   finished: false and where it stands.
@@ -71,28 +70,11 @@ Work for this project is tracked on the illimité board "<board>" (<board id>).
 Show the person, then write, these in `.claude/settings.json` (merge with
 what is there; never remove other settings):
 
-- For a single agent: `"env": { "ILLIMITE_AGENT": "<role>" }`, so files
-  attach under that name.
 - For several roles working at once in one session (a Claude Code agent
   team): `"env": { "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1" }`, and tell
   the person that each teammate should be spawned with its role name.
 
-Add `outputs/` to `.gitignore` unless the person wants those files in the
-repository.
-
-## 5. File attachments (optional)
-
-Files in `outputs/` attach to cards only once the plugin has an illimité
-access key. Tell the person how, in two steps, and don't ask them to paste
-the key to you:
-
-1. In illimité: Settings, Connected apps, **Make a key**, with **Read and
-   change**.
-2. In Claude Code, run `/plugin configure illimite@<marketplace>` (the
-   plugin's name as `/plugin` lists it) and paste it as the access key. It
-   is kept in secure storage, and Claude never sees it.
-
-## 6. Waking agents (optional)
+## 5. Waking agents (optional)
 
 An agent only sees the board while it runs. illimité can start it again when
 someone @mentions it, comments on a card it holds, sends its work back, or
@@ -127,8 +109,8 @@ above):
 Optionally the same task can also get a **Schedule** trigger (weekday
 mornings, say) so the role picks up unclaimed work without being asked.
 
-## 7. Finish
+## 6. Finish
 
 Summarise in a few lines what you set up and which optional steps are left
-for the person (the access key, the wake tasks). Suggest a first run:
+for the person (the wake tasks). Suggest a first run:
 `/illimite:next <role>`.
