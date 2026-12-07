@@ -1,13 +1,15 @@
 {
   "name": "illimite",
   "displayName": "illimité",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Set Claude up to work from your illimité boards: agents claim cards, follow what was decided, hand work in, attach what they make and wake when someone needs them.",
   "author": {
     "name": "Studio Illimité inc.",
     "url": "https://illimite.io"
   },
   "homepage": "https://illimite.io",
+  "repository": "https://github.com/Studio-Illimite-inc/illimite-plugin",
+  "documentationUrl": "https://github.com/Studio-Illimite-inc/illimite-plugin#readme",
   "license": "MIT",
   "keywords": [
     "project-management",
