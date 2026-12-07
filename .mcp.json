@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "illimite": {
+      "type": "http",
+      "url": "https://illimite.io/mcp"
+    }
+  }
+}

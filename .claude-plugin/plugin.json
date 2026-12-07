@@ -1,0 +1,43 @@
+{
+  "name": "illimite",
+  "displayName": "illimité",
+  "version": "0.2.0",
+  "description": "Set Claude up to work from your illimité boards: agents claim cards, follow what was decided, hand work in, attach what they make and wake when someone needs them.",
+  "author": {
+    "name": "Studio Illimité inc.",
+    "url": "https://illimite.io"
+  },
+  "homepage": "https://illimite.io",
+  "license": "MIT",
+  "keywords": [
+    "project-management",
+    "kanban",
+    "tasks",
+    "planning",
+    "agent-teams",
+    "illimite"
+  ],
+  "supportUrl": "https://illimite.io/contact",
+  "privacyPolicyUrl": "https://illimite.io/privacy",
+  "termsOfServiceUrl": "https://illimite.io/terms",
+  "icon": "./.claude-plugin/icon.png",
+  "userConfig": {
+    "illimite_key": {
+      "type": "string",
+      "title": "illimité access key",
+      "description": "Optional. Lets the plugin attach files agents save in outputs/ to the card they are working on. Make one in illimité under Settings, Connected apps, Make a key, with Read and change.",
+      "sensitive": true
+    },
+    "agent_name": {
+      "type": "string",
+      "title": "Agent name",
+      "description": "The name your agent claims cards under, such as frontend or researcher. A project can override it with ILLIMITE_AGENT in .claude/settings.json.",
+      "default": "claude"
+    }
+  },
+  "network": {
+    "hosts": [
+      "illimite.io"
+    ]
+  }
+}
