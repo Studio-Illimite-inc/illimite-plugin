@@ -1,6 +1,6 @@
 ---
 name: work-with-illimite
-description: Judgement for keeping an illimité board as a project's memory while working - writing a plan the work can be checked against, choosing what to log as a decision, shaping a request into cards, and handing work in. Use when planning work onto an illimité board, or starting, doing or finishing a task tracked there.
+description: Judgement for keeping an illimité board as a project's memory while working - writing a plan the work can be checked against, choosing what to log as a decision and its class, following the board's rules and limits, shaping a request into cards, and handing work in. Use when planning work onto an illimité board, or starting, doing or finishing a task tracked there.
 ---
 
 # Working with illimité well
@@ -42,6 +42,21 @@ alternative you rejected, in 1 to 3 sentences, on the cards it affects (the
 whole board for a convention). Skip what the code or card already makes
 obvious. When a decision replaces an earlier one, say so with `replaces_id`
 rather than leaving both standing.
+
+Give each decision its class (`class` on `log_decision`, `decision_class`
+beside `decision` on other calls):
+
+- `choice` (the default): one way picked over another, and why.
+- `rule`: something to always do from now on ("every list view pages at 50").
+- `forbids`: something never to do ("no new dependencies in the server").
+- `exception`: where this area works differently from a broader rule ("the
+  admin screens may use tables, unlike the rest of the app").
+
+Mark a rule, forbids or exception only when the person set it or it was
+agreed, not for a preference of your own. Put a project-wide one on the
+whole board. Limits come back first from `start_work`, `get_board` and
+`get_card` (tagged RULE, FORBIDS, EXCEPTION): treat them as hard
+constraints, and ask before going against one.
 
 ## Handing in
 

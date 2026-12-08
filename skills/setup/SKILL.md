@@ -55,8 +55,11 @@ Work for this project is tracked on the illimité board "<board>" (<board id>).
 - Before working on something, find its card (search_cards) or plan it as
   one card with its steps as subtasks (add_from_outline), then start_work
   with a plan that says what you will do and how you will know it worked.
-- Follow the decisions, lessons and Context notes start_work returns.
-- Log each choice someone could later ask "why?" about with log_decision.
+- Follow the decisions, lessons and Context notes start_work returns: its
+  limits (RULE: always, FORBIDS: never, EXCEPTION: where an area differs)
+  come first and are not to be crossed without asking.
+- Log each choice someone could later ask "why?" about with log_decision,
+  with class rule or forbids for an always or a never.
 - Attach screenshots, renders and other files you make to the card
   (attach_file).
 - When done, finish_work with a note of what was done and check_first with
